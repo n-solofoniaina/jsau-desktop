@@ -1,14 +1,26 @@
+# jsau-desktop
 
-p
+![pipeline](https://gitlab.sorbonne-paris-nord.fr/12110636/jsau-desktop/badges/main/pipeline.svg)
+![coverage](https://gitlab.sorbonne-paris-nord.fr/12110636/jsau-desktop/badges/main/coverage.svg)
 
-Application desktop Electron dans le cadre du projet JSAU.
+## Installation
+npm install
 
-## Scripts
+## Lancer l'application 
+npm start
 
-- `npm start` : démarre l’application Electron
--
-- ## État du projet
--
-- Cette application est une base Electron minimale.
-- Certaines fonctionnalités (tests, lint, CI, etc.) peuvent être ajoutées ultérieurement.
--
+## Test
+npm test / t
+ 
+## Lint
+npm run lint 
+npm run lint:fix
+
+## Lint css
+npm run stylelint
+npm run stylelint:fix
+
+## Build
+npm run build
+
+
