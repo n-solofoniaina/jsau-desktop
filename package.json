@@ -1,0 +1,23 @@
+{
+  "name": "jsau-desktop",
+  "version": "1.0.0",
+  "description": "To make it easy for you to get started with GitLab, here's a list of recommended next steps.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "electron --no-sandbox --disable-gpu .",
+    "start-max": "electron --no-sandbox --disable-gpu --max .",
+    "start-debug": "electron --no-sandbox --disable-gpu --debug .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@gitlab.sorbonne-paris-nord.fr:12110636/jsau-desktop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "39.2.6"
+  }
+}
